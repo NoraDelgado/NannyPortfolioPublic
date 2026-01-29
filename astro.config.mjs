@@ -5,7 +5,7 @@ import sitemap from '@astrojs/sitemap';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://nora-nanny.pages.dev',
+  site: 'https://nora-mami.pages.dev',
   integrations: [
     tailwind(),
     sitemap(),

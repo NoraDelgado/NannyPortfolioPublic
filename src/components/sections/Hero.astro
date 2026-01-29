@@ -19,7 +19,7 @@ import heroImage from '../../assets/images/pic3.jpg';
         </p>
         
         <div class="flex flex-col sm:flex-row gap-4 mb-8">
-          <Button href="https://blinq.me/kSgFrfaUE33ZwKAnvruJ?bs=icl" size="lg">
+          <Button href={contactInfo.xUrl} size="lg">
             Let's Connect
           </Button>
           <Button href="#about" variant="secondary" size="lg">
@@ -29,13 +29,9 @@ import heroImage from '../../assets/images/pic3.jpg';
         
         <div class="flex flex-wrap gap-6 text-gray-600">
           <div class="flex items-center gap-2">
-            <span class="text-2xl" aria-hidden="true">📍</span>
-            <span>{contactInfo.location}</span>
-          </div>
-          <div class="flex items-center gap-2">
-            <span class="text-2xl" aria-hidden="true">📱</span>
-            <a href={`tel:${contactInfo.phone}`} class="hover:text-accent-600 transition-colors">
-              {contactInfo.phoneFormatted}
+            <span class="text-2xl" aria-hidden="true">𝕏</span>
+            <a href={contactInfo.xUrl} class="hover:text-accent-600 transition-colors">
+              {contactInfo.xHandle}
             </a>
           </div>
         </div>
@@ -47,7 +43,7 @@ import heroImage from '../../assets/images/pic3.jpg';
           <div class="absolute inset-0 bg-primary-200 rounded-3xl transform rotate-3"></div>
           <Image 
             src={heroImage}
-            alt="Nora Delgado engaging with children through play-based learning activities"
+            alt="Nora Mami engaging with children through play-based learning activities"
             class="relative rounded-3xl shadow-2xl object-cover w-full aspect-[4/5]"
             widths={[400, 800, 1200]}
             sizes="(max-width: 1024px) 100vw, 50vw"

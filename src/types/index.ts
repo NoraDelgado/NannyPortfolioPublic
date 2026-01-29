@@ -17,8 +17,10 @@ export interface Certification {
 }
 
 export interface ContactInfo {
-  phone: string;
-  phoneFormatted: string;
-  location: string;
   name: string;
+  xHandle?: string;
+  xUrl?: string;
+  location?: string;
+  phone?: string;
+  phoneFormatted?: string;
 }

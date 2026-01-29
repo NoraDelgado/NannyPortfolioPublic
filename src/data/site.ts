@@ -1,10 +1,10 @@
 import type { ContactInfo, Service, Certification } from '../types';
 
 export const contactInfo: ContactInfo = {
-  name: "Nora Delgado",
-  phone: "8136189252",
-  phoneFormatted: "(813) 618-9252",
-  location: "North Fort Myers & Cape Coral, Florida"
+  name: "Nora Mami",
+  xHandle: "@notnoramami",
+  xUrl: "https://x.com/notnoramami",
+  location: "Southwest Florida"
 };
 
 export const services: Service[] = [

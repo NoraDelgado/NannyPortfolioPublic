@@ -5,8 +5,8 @@ interface Props {
 }
 
 const { 
-  title = "Nora Delgado | Professional Nanny | North Fort Myers, FL",
-  description = "Experienced professional nanny offering structured, safe, and socialized childcare in North Fort Myers and Cape Coral, Florida. Data-driven approach with developmental focus."
+  title = "Nora Mami | Professional Nanny | Southwest Florida",
+  description = "Experienced professional nanny offering structured, safe, and socialized childcare. Data-driven approach with developmental focus and play-based learning."
 } = Astro.props;
 
 import '../styles/global.css';
@@ -35,20 +35,14 @@ import '../styles/global.css';
     
     <title>{title}</title>
     
-    <!-- Local Business Schema -->
+    <!-- Person Schema -->
     <script is:inline type="application/ld+json" set:html={JSON.stringify({
       "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "name": "Nora Delgado - Professional Nanny",
+      "@type": "Person",
+      "name": "Nora Mami",
+      "jobTitle": "Professional Nanny",
       "description": "Professional nanny services with early childhood development focus",
-      "telephone": "+1-813-618-9252",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "North Fort Myers",
-        "addressRegion": "FL",
-        "addressCountry": "US"
-      },
-      "priceRange": "$$"
+      "sameAs": ["https://x.com/notnoramami"]
     })} />
   </head>
   <body>
